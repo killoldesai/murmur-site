@@ -9,7 +9,7 @@ SITE = {
     "domain": "https://murmur.netofficials.com",
     "tagline": "Private speech to text for iPhone, iPad, Mac and Apple Watch",
     # Set this to the App Store link once the app is live; every download button switches over.
-    "app_store_url": "",
+    "app_store_url": "https://apps.apple.com/us/app/murmur-private-transcription/id6827877311",
     "support_url": "https://github.com/killoldesai/murmur/issues",
     "email": "murmur@netofficials.com",
     "updated": "2026-10-29",
